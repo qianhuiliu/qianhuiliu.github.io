@@ -27,20 +27,6 @@ My research interests include spiking neural networks: encoding, learning and ar
 - *2016.09 - 2021.09*, Ph.D., College of Computer Science and Technology, Zhejiang University (ZJU), China.
 - *2012.09 - 2016.06*, B.Eng., College of Computer Science and Technology, Zhejiang University (ZJU), China.
 
-# 🔥 News
-
-- 2026.03: One paper accepted by IEEE TCSVT.
-- 2026.02: One paper accepted by CVPR.
-- 2026.01: One paper accepted by ICLR.
-- 2025.12: One project was granted by the Shandong Excellent Young Scientists Fund Program (Overseas).
-- 2025.06: I joined the School of Artificial Intelligence, Shandong University.
-- 2025.05: One paper accepted by IEEE TC.
-- 2025.01: One paper accepted by IEEE TIP.
-- 2024.12: One paper accepted by ICASSP.
-- 2024.06: One paper accepted by INTERSPEECH.
-- 2024.05: Completed our amazing FD-Fabrics project. Power Team!
-- 2024.04: One paper accepted by IJCAI.
-
 # 📝 Selected Publications
 \* Co-first author, \# Corresponding author
 - Neural Architecture Search of Time-to-First-Spike-Coded Spiking Neural Networks for Efficient Eye-based Emotion Recognition, Qianhui Liu, Jing Yang, Miao Yu, Trevor E. Carlson, Gang Pan, Haizhou Li, Zhumin Chen, 34th ACM International Conference on Multimedia (MM), 2026.
