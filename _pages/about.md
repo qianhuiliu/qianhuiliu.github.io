@@ -29,8 +29,8 @@ My research interests include spiking neural networks: encoding, learning and ar
 
 # 📝 Selected Publications
 \* Co-first author, \# Corresponding author
-- Neural Architecture Search of Time-to-First-Spike-Coded Spiking Neural Networks for Efficient Eye-based Emotion Recognition, Qianhui Liu, Jing Yang, Miao Yu, Trevor E. Carlson, Gang Pan, Haizhou Li, Zhumin Chen, 34th ACM International Conference on Multimedia (MM), 2026.
-- ShiftLIF: Efficient Multi-Level Spiking Neurons with Power-of-Two Quantization, Kaiwen Tang, Di Yu, Jiaqi Zheng, Changze Lv, Qianhui Liu, Zhanglu Yan, Weng-Fai Wong, 34th ACM International Conference on Multimedia (MM), 2026.
+- Neural Architecture Search of Time-to-First-Spike-Coded Spiking Neural Networks for Efficient Eye-based Emotion Recognition, **Qianhui Liu**, Jing Yang, Miao Yu, Trevor E. Carlson, Gang Pan, Haizhou Li, Zhumin Chen, ACM International Conference on Multimedia (MM), 2026.
+- ShiftLIF: Efficient Multi-Level Spiking Neurons with Power-of-Two Quantization, Kaiwen Tang, Di Yu, Jiaqi Zheng, Changze Lv, **Qianhui Liu**, Zhanglu Yan, Weng-Fai Wong, ACM International Conference on Multimedia (MM), 2026.
 -  Lightweight and Personalized Single-Eye Emotion Recognition via CNN-SNN Spatiotemporal Learning and Memory-Inferred Event Features, **Qianhui Liu**, Jiqing Zhang, Yang Wang, Malu Zhang, Xin Yang, Gang Pan, Haizhou Li, IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2026.
 -  SpikeTrack: High-performance and Energy-efficient Event-Based Object Tracking with Spiking Neural Network, Yang Wang, Jiqing Zhang, Chuanyu Sun, **Qianhui Liu**, Huilin Ge, Ziqi Wei, Xin Yang, CVPR, 2026.
 -  Otters: An Energy-Efficient SpikingTransformer via Optical Time-to-First-Spike Encoding, Zhanglu Yan, Jiayi Mao, **Qianhui Liu**, Fanfan Li, Gang Pan, Tao Luo, Bowen Zhu, Weng-Fai Wong, ICLR, 2026.
