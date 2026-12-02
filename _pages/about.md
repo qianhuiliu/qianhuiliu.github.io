@@ -29,18 +29,19 @@ My research interests include spiking neural networks: encoding, learning and ar
 
 # 📝 Selected Publications
 \* Co-first author, \# Corresponding author
+- Matterhorn: Masked Time-to-First-Spike Encoding by Reassigning the Silent State for Sparse and Energy-Efficient Spiking Transformers, Zhanglu Yan, Zixuan Zhu, Kaiwen Tang, Zhenyu Bai, Qianhui Liu, Yongxin Zhu, Weng-Fai Wong, The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027.
 - Neural Architecture Search of Time-to-First-Spike-Coded Spiking Neural Networks for Efficient Eye-based Emotion Recognition, **Qianhui Liu**, Jing Yang, Miao Yu, Trevor E. Carlson, Gang Pan, Haizhou Li, Zhumin Chen, ACM International Conference on Multimedia (MM), 2026.
 - ShiftLIF: Efficient Multi-Level Spiking Neurons with Power-of-Two Quantization, Kaiwen Tang, Di Yu, Jiaqi Zheng, Changze Lv, **Qianhui Liu**, Zhanglu Yan, Weng-Fai Wong, ACM International Conference on Multimedia (MM), 2026.
 -  Lightweight and Personalized Single-Eye Emotion Recognition via CNN-SNN Spatiotemporal Learning and Memory-Inferred Event Features, **Qianhui Liu**, Jiqing Zhang, Yang Wang, Malu Zhang, Xin Yang, Gang Pan, Haizhou Li, IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2026.
 -  SpikeTrack: High-performance and Energy-efficient Event-Based Object Tracking with Spiking Neural Network, Yang Wang, Jiqing Zhang, Chuanyu Sun, **Qianhui Liu**, Huilin Ge, Ziqi Wei, Xin Yang, CVPR, 2026.
--  Otters: An Energy-Efficient SpikingTransformer via Optical Time-to-First-Spike Encoding, Zhanglu Yan, Jiayi Mao, **Qianhui Liu**, Fanfan Li, Gang Pan, Tao Luo, Bowen Zhu, Weng-Fai Wong, ICLR, 2026.
+-  Otters: An Energy-Efficient Spiking Transformer via Optical Time-to-First-Spike Encoding, Zhanglu Yan, Jiayi Mao, **Qianhui Liu**, Fanfan Li, Gang Pan, Tao Luo, Bowen Zhu, Weng-Fai Wong, ICLR, 2026.
 -  Human-Inspired Computing for Robust and Efficient Audio-Visual Speech Recognition, **Qianhui Liu**, Jiadong Wang, Yang Wang, Xin Yang, Gang Pan, Haizhou Li, IEEE Transactions on Computers (TC), 2025.
 -  Spiking Neural Networks with Adaptive Membrane Time Constant for Event-Based Tracking, Jiqing Zhang, Malu Zhang, Yuanchen Wang, **Qianhui Liu**#, Baocai Yin, Haizhou Li, Xin Yang, IEEE Transactions on Image Processing (TIP), 2025.
 -  Two-Stream Spiking Neural Network for Event-based Action Recognition, Lian Shuang, **Qianhui Liu**\*, Ziling Wang, Jia Su, Zhibin Zuo, Yi Zhang, Rui Yan, Huajin Tang, International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2025.
 -  LitE-SNN: Designing Lightweight Spiking Neural Network through Compressive Network Search and Joint Optimization, **Qianhui Liu**, Jiaqi Yan, Malu Zhang, Gang Pan, Haizhou Li, The 33rd International Joint Conference on Artificial Intelligence (IJCAI), 2024.
 -  Intelligent Event-Based Lip-Reading Word Classification with SNN Using Spatio-Temporal Attention Features and Triplet Loss, **Qianhui Liu**, Meng Ge, Haizhou Li, Information Sciences, 2024.
 -  Efficient Spiking Neural Network Design via Neural Architecture Search, Jiaqi Yan, **Qianhui Liu**\*, Malu Zhang, Lang Feng, De Ma, Haizhou Li, Gang Pan, Neural Networks, 2024. 
--  SVAD: A Robust, Low Power and Real-time Voice Activity Detection Using Spiking Neural Networks, Qu Yang, **Qianhui Liu**\*\#, Nan Li, Meng Ge, Zeyang Song, Haizhou Li. International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2024.
+-  SVAD: A Robust, Low-Power and Real-time Voice Activity Detection Using Spiking Neural Networks, Qu Yang, **Qianhui Liu**\*\#, Nan Li, Meng Ge, Zeyang Song, Haizhou Li. International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2024.
 -  ED-sKWS: Early-Decision Spiking Neural Networks for Rapid and Energy-Efficient Keyword Spotting, Zeyang Song, **Qianhui Liu**\#, Qu Yang, Yizhou Peng, Haizhou Li, Interspeech, 2024.
 -  Learnable Surrogate Gradient for Direct Training Spiking Neural Networks, Shuang Lian, Jiangrong Shen, **Qianhui Liu**, Ziming Wang, Rui Yan, Huajin Tang, The 32nd International Joint Conference on Artificial Intelligence (IJCAI), 2023. 
 -  Adaptive Traffic Signal Control on Devices with Extremely Limited Resources,  Dong Xing, Qian Zheng, **Qianhui Liu**, Gang Pan. The 31st International Joint Conference on Artificial Intelligence (IJCAI),  2022.
